@@ -7,4 +7,6 @@ import org.springframework.stereotype.Repository
 @Repository
 interface ProspectoRepository : JpaRepository<Prospecto, Long> {
     fun findByRut(rut: String): Prospecto?
+
+
 }
